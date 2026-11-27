@@ -69,7 +69,7 @@ Used ChatGPT to understand React error messages and debug issues. Following the 
 
 ## 🔗 Live Demo
 
-🌐 [View on Vercel](https://your-vercel-url.vercel.app)
+🌐 [View on Vercel](https://apnoaitask2-rho.vercel.app/)
 
 ## 📝 License
 
