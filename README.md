@@ -34,7 +34,7 @@ A modern **glassmorphism profile card** built with React 18, Tailwind CSS, and v
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/apnoai-task-2-yourname.git
+   git clone https://github.com/Shubhham-golekar/apnoai_task_2.git
    ```
 2. Open `index.html` in your browser — that's it!
 
